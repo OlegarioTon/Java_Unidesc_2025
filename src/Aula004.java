@@ -1,0 +1,2 @@
+public class Aula004 {
+}
